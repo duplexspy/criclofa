@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="cricket_green">#0f5132</color>
+    <color name="cricket_dark">#0a3622</color>
+    <color name="cricket_gold">#f59e0b</color>
+    <color name="white">#FFFFFFFF</color>
+</resources>

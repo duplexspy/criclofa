@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+    <title>Cricket 🦗</title>
+    <meta name="application-name" content="Cricket" />
+    <meta name="description" content="Cricket - Web application for recording, viewing, and analyzing cricket match data and player leaderboards.">
+    
+    <link rel="icon" type="image/png" href="./logo.png" />
+    <link rel="alternate icon" type="image/x-icon" href="./favicon.ico" />
+    
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Cricket 🦗">
+    <meta property="og:description" content="Cricket - Web application for recording, viewing, and analyzing cricket match data.">
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:title" content="Cricket 🦗">
+    <meta name="twitter:description" content="Cricket - Web application for recording, viewing, and analyzing cricket match data.">
+    <script>
+      (function() {
+        try {
+          var mode = localStorage.getItem('cricscore_theme_mode');
+          if (mode === 'dark' || !mode) {
+            document.documentElement.classList.add('dark');
+          } else {
+            document.documentElement.classList.remove('dark');
+          }
+        } catch (e) {
+          document.documentElement.classList.add('dark');
+        }
+      })();
+    </script>
+  </head>
+
+  <body>
+    <div id="root"></div>
+    <script type="module" src="./src/main.tsx"></script>
+  </body>
+</html>
