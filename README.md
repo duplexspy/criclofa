@@ -2,7 +2,7 @@
 
 <img src="public/logo.png" alt="CricScore App Logo" width="140" />
 
-# CricScore (CricLofa)
+# CricScore 
 
 **A modern, offline-first Cricket Scorecard, Stats & Team Manager for Android & Web.**
 
@@ -11,7 +11,7 @@
 [![Downloads](https://img.shields.io/github/downloads/duplexspy/criclofa/total?style=for-the-badge&logo=github&label=Downloads&color=brightgreen)](https://github.com/duplexspy/criclofa/releases)
 [![Latest Release](https://img.shields.io/github/v/release/duplexspy/criclofa?style=for-the-badge&logo=android&label=Latest%20Release&color=blue)](https://github.com/duplexspy/criclofa/releases/latest)
 [![Platform](https://img.shields.io/badge/Platform-Android%20%7C%20Web-orange?style=for-the-badge&logo=android)](https://github.com/duplexspy/criclofa/releases)
-[![Made by Grid X](https://img.shields.io/badge/Made%20by-Grid%20X-purple?style=for-the-badge)](https://github.com/duplexspy/criclofa)
+[![Made by Greed_x](https://img.shields.io/badge/Made%20by-Grid%20X-purple?style=for-the-badge)](https://github.com/duplexspy/criclofa)
 
 </div>
 
